@@ -17,3 +17,11 @@ df_clean = df.dropna()
 
 # Display the cleaned dataset shape
 print(df_clean.shape)
+# Count penguins by species
+print(df_clean["species"].value_counts())
+
+# Calculate average body mass by species
+print(df_clean.groupby("species")["body_mass_g"].mean())
+
+# Calculate average flipper length by species
+print(df_clean.groupby("species")["flipper_length_mm"].mean())

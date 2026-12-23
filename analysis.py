@@ -25,3 +25,16 @@ print(df_clean.groupby("species")["body_mass_g"].mean())
 
 # Calculate average flipper length by species
 print(df_clean.groupby("species")["flipper_length_mm"].mean())
+# Data visualization
+import matplotlib.pyplot as plt
+
+df_clean.groupby("species")["body_mass_g"].mean().plot(
+    kind="bar", color="skyblue"
+)
+
+plt.title("Average Body Mass by Species")
+plt.xlabel("Species")
+plt.ylabel("Body Mass (g)")
+plt.tight_layout()
+plt.savefig("penguins_chart.png")
+plt.show()

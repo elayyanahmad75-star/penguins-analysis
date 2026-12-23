@@ -9,3 +9,11 @@ print(df.head())
 print(df.shape)
 print(df.info())
 print(df.describe())
+# Check missing values
+print(df.isnull().sum())
+
+# Remove missing values
+df_clean = df.dropna()
+
+# Display the cleaned dataset shape
+print(df_clean.shape)
